@@ -1,0 +1,100 @@
+@media (min-width: 575.98px) {}
+
+@media (min-width: 768px) {}
+
+@media (min-width: 992px) {
+
+  .navbar-collapse {
+    background-color: transparent !important;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  #logo {
+    width: 10%;
+  }
+
+  .navbar-nav .nav-link.active,
+  .navbar-nav .nav-link.show {
+    color: #009AD8;
+    border: 2px solid #009AD8;
+    border-radius: 20px;
+  }
+
+  .btn-primary {
+    --bs-btn-color: #fff;
+    --bs-btn-bg: #009AD8;
+    --bs-btn-border-color: #009AD8;
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: #0b5ed7;
+    --bs-btn-hover-border-color: #0a58ca;
+    --bs-btn-focus-shadow-rgb: 49, 132, 253;
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: #0a58ca;
+    --bs-btn-active-border-color: #0a53be;
+    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: #009AD8;
+    --bs-btn-disabled-border-color: #009AD8;
+    width: 10%;
+    border-radius: 23px;
+    position: absolute;
+    top: 24%;
+    left: 79.3%;
+    padding: 12px;
+
+  }
+
+  .all-weather-cards {
+    background-color: #1E202B;
+    height: 65vh;
+  }
+
+  #forecast1 .card-body {
+    background-color: #323544;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 0px;
+  }
+
+  #forecast3 .card-body {
+    background-color: #323544;
+    border-bottom-left-radius: 0px;
+    border-bottom-right-radius: 10px;
+  }
+
+  #forecast1 {
+    border-top-left-radius: 10px;
+  }
+
+  #forecast1 .card-header {
+    border-radius: 0 !important;
+  }
+
+  #forecast1 .card-header {
+    border-top-left-radius: 10px !important;
+  }
+
+  #forecast3 .card-header {
+    border-radius: 0 !important;
+  }
+
+  #forecast3 .card-header {
+    border-top-right-radius: 10px !important;
+  }
+
+
+  .button-subscribe {
+    position: absolute;
+    top: 53.4%;
+    left: 82.5%;
+    width: 13%;
+  }
+  footer {
+    background-color: #262936;
+    height: 30vh;
+}
+}
+
+@media (min-width: 1200px) {}
+
+@media (min-width: 1400px) {}
